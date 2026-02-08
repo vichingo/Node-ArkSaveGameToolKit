@@ -26,7 +26,7 @@
     "chunk": "0.0.2",
     "collections": "^5.1.2",
     "colors": "^1.1.2",
-    "lodash": "^4.17.4",
+    "lodash": "^4.17.23",
     "napajs": "^0.2.3",
     "pg": "^6.4.2",
     "pg-hstore": "^2.3.2",
